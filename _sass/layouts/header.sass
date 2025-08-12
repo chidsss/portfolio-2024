@@ -1,0 +1,107 @@
+// 
+        // Header
+.header-container
+        background-color:               $primarycolor
+        padding-bottom:                 1.5rem        
+        @media #{ $slargeup }
+                width:                  100vw
+                height:                 100vh
+                padding:                1rem 3rem
+                
+        
+        
+                
+.header-text
+        max-width:                      90%
+        margin:                         2.5rem auto 0 auto
+        color:                          $white
+        @media #{ $smallup }
+                margin:                 5rem auto 0 auto
+                font-size:              1.8rem
+        @media #{ $mediumup }
+                width:                  90%
+               
+
+.header-text-p 
+        font-family:                    obviously
+        font-weight:                    500
+        font-style:                     normal
+        font-size:                      $picofont
+        color:                          $white
+        line-height:                    24.75px
+        @media #{ $slargeup }
+                font-size:              18px
+                padding-bottom:         0.5rem
+        span 
+                position:               relative
+                svg 
+                        position:       relative
+                        top:            -3px
+
+
+.waving-hand
+        animation:                      waver 0.9s alternate infinite
+        animation-timing-function:      ease
+        transition:                     1s ease
+        @media #{ $slargeup }
+                width:                  18px
+                height:                 25px
+
+
+@keyframes waver
+        0%
+                transform:              translate(0, 0)
+        50%
+                transform:              translate(0, 0) rotate(45deg)
+        100%
+               transform:               translate(0, 0)
+               
+.header-h1-container
+        position:                       relative
+
+.header-h1-1
+        position:                       absolute
+        top:                            -12px
+        @media #{ $slargeup }
+                top:                    -13px
+
+        
+.header-h1-2
+        -webkit-text-fill-color:        $primarycolor
+        -webkit-text-stroke-width:      0.3px
+        -webkit-text-stroke-color:      $white
+        @media #{ $slargeup }
+                -webkit-text-stroke-width:      1.1px
+        
+.header-text-h1
+        color:                          $white
+        line-height:                    60px
+        font-size:                      1.6rem
+        max-width:                      1200px
+        letter-spacing:                 4%
+        @media #{ $smallup }
+                font-size:              34px
+        @media #{ $mediumup }
+                line-height:            1.5
+                font-size:              44px
+        @media #{ $slaptop }
+                line-height:            90.2px
+                font-size:              64px
+
+.header-text-a
+        color:                          $white
+        font-size:                      16px
+        &:hover, &:focus, &:active
+                cursor:                 url("/uploads/cursor-1.png"), default
+                color:                  $white
+
+.header-text-p2
+        font-family:                    obviously
+        font-weight:                    500
+        font-style:                     normal
+        font-size:                      $picofont
+        color:                          $white
+        line-height:                    22px
+        letter-spacing:                 4%
+        @media #{ $slargeup }
+                font-size:              16px

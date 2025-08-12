@@ -1,0 +1,40 @@
+---
+layout: default
+---
+
+{%- assign latestPost = site.projects -%}
+        {%- for item in latestPost -%}
+            <section class="project-container list-item" id="projects" data-color="{{item.color}}">
+                <div class="project-container-inner">
+                    <h1 class="mt-0 project-container-h1" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 300; scroll: true; repeat: true">Projects</h1>
+                    <div class="project-flex">
+                        <div uk-scrollspy="cls: uk-animation-slide-right-medium; delay: 500; scroll: true; repeat: true">
+                            <div class="project-container1-color project-container1">
+                                <h2 class="project-container-h2">{{item.title}}</h2>
+                                <div class="project-container2">
+                                    <a href="{{ item.layout }}">
+                                        <img class="project-container-img" src="{{item.featured-image}}" alt="{{item.image-alt}}">
+                                    </a>
+                                </div>
+                                <p class="project-container-p"><span>{{item.project-time}}</span></p>
+                            </div>
+                            <div class="livesite-container livesite-container-background float-img" >
+                                <a class="" href="{{ item.layout }}">
+                                    <span>
+                                        {%- include icons.html icon= 'link' -%}
+                                    </span>
+                                    Explore
+                                </a>
+                            </div> 
+                        </div>
+                        <div class="progress-container show-slargeup" uk-scrollspy="cls: uk-animation-slide-right-medium; delay: 500; scroll: true; repeat: true">
+                            <span class="progress-span progress-span1">01</span>
+                            <div class=" progress">
+                                <div class="progress-value"></div>
+                            </div>
+                            <span class="progress-span progress-span2">04</span>
+                        </div>
+                    </div>    
+                </div>  
+            </section>
+        {%- endfor -%}

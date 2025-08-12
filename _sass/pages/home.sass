@@ -1,0 +1,316 @@
+// 
+    // Home Page
+
+.inner-wrapper
+    counter-reset:                                      my-awesome-counter
+    @media #{ $slargeup }
+        display:                                        flex
+        flex-direction:                                 row
+        width:                                          540vw
+        transform:                                      rotate(90deg) translateY(-100vh)
+        transform-origin:                               top left
+        
+
+.inner-wrapper .list-item
+    counter-increment:                                  my-awesome-counter
+    &:first-of-type::before
+        color:                                          $koyatextcolor
+    &:nth-of-type(2)::before
+        color:                                          $npowertextcolor 
+    &:nth-of-type(3)::before
+        color:                                          $lighthousetextcolor 
+    &:nth-of-type(4)::before
+        color:                                          $seakatextcolor 
+    &::before
+        content:                                        "0"counter(my-awesome-counter)
+        font-weight:                                    $bold
+        font-size:                                      30px
+        position:                                       relative
+        transform:                                      translate(1300%, 13%)
+        width:                                          20px
+        z-index:                                        1
+        @media #{ $smediumup }
+            transform:                                  translate(2370%, 14%)
+            font-size:                                  50px
+        
+
+
+.outer-wrapper
+    @media #{ $slargeup }
+        width:                                          100vh
+        height:                                         100vw
+        transform:                                      rotate(-90deg) translateX(-100vh)
+        transform-origin:                               top left
+        overflow-y:                                     scroll
+        overflow-x:                                     hidden
+        position:                                       absolute
+        scrollbar-width:                                none
+        -ms-overflow-style:                             none
+
+::-webkit-scrollbar
+    @media #{ $slargeup }
+        display:                                        none
+    
+.project-container
+    display:                                            flex
+    justify-content:                                    center
+    @media #{ $slargeup }
+        width:                                          100vw
+        height:                                         100vh
+    &:first-of-type
+        background-color:                               $koyacolor 
+        h1 
+            -webkit-text-fill-color:                    $koyacolor
+            -webkit-text-stroke-color:                  $koyatextcolor
+        h2, p
+            color:                                      $koyatextcolor
+        .project-container1-color
+            background-color:                           rgb(204, 223, 244)
+            height:                                     500px
+            max-width:                                  489px
+        .project-container-img
+            height:                                     450px
+        .livesite-container-background
+            background-color:                           $koyatextcolor
+        .project-container-p
+            bottom:                                     10%
+        .project-container-p::before
+            background:                                 $koyatextcolor
+        .progress
+            background-color:                           rgba(0, 119, 255,0.4)
+        .progress-span
+            color:                                      $koyatextcolor
+        .progress-value 
+            animation:                                  load 3s normal forwards
+            border-radius:                              100px
+            background:                                 $koyatextcolor
+            height:                                     3px
+            width:                                      0
+        @keyframes load
+            0%
+                width:                                  0
+            100%
+                width:                                  25%
+            
+    &:nth-of-type(2)
+        background-color:                               $npowercolor
+        h1 
+            -webkit-text-fill-color:                    $npowercolor
+            -webkit-text-stroke-color:                  $npowertextcolor
+        h2, p 
+            color:                                      $npowertextcolor
+        .project-container1-color
+            background-color:                           #E4ECE5
+            height:                                     400px
+            max-width:                                  489px
+            @media #{ $smediumup }
+                height:                                 500px
+        .project-container-img
+            padding:                                    0 1.5rem
+        .livesite-container-background
+            background-color:                           $npowertextcolor
+        .project-container-p::before
+            background:                                 $npowertextcolor
+        .progress
+            background-color:                           rgba(61, 181, 74,0.4)
+        .progress-span
+            color:                                      $npowertextcolor
+        .progress-value 
+            animation:                                  load2 6s normal forwards
+            border-radius:                              100px
+            background:                                 $npowertextcolor
+            height:                                     3px
+            width:                                      0
+        @keyframes load2
+            0%
+                width:                                  0
+            100%
+                width:                                  50%
+    &:nth-of-type(3)
+        background-color:                               $lighthousecolor
+        h1 
+            -webkit-text-fill-color:                    $lighthousecolor
+            -webkit-text-stroke-color:                  $lighthousetextcolor
+        h2, p 
+            color:                                      $lighthousetextcolor
+        .project-container1-color
+            background-color:                           #CCE4F5
+            height:                                     500px
+        .project-container-img
+            height:                                     450px
+        .livesite-container-background
+            background-color:                           $lighthousetextcolor
+        .project-container-p::before
+            background:                                 $lighthousetextcolor
+        .progress
+            background-color:                           rgba(52, 169, 255,0.4)
+        .progress-span
+            color:                                      $lighthousetextcolor
+        .progress-value 
+            animation:                                  load3 9s normal forwards
+            border-radius:                              100px
+            background:                                 $lighthousetextcolor
+            height:                                     3px
+            width:                                      0
+        @keyframes load3
+            0%
+                width:                                  0
+            100%
+                width:                                  75%
+
+    &:nth-of-type(4)
+        background-color:                               $seakacolor
+        h1 
+            -webkit-text-fill-color:                    $seakacolor
+            -webkit-text-stroke-color:                  $seakatextcolor
+        h2, p 
+            color:                                      $seakatextcolor
+        .project-container1-color
+            background-color:                           #F2E1F2
+            height:                                     400px
+            @media #{ $smediumup }
+                height:                                 500px
+        .project-container-img
+            padding:                                    1rem
+        .livesite-container-background
+            background-color:                           $seakatextcolor
+        .project-container-p
+            bottom:                                     10%
+        .project-container-p::before
+            background:                                 $seakatextcolor
+        .progress
+            background-color:                           rgba(144, 39, 142, 0.4)
+        .progress-span
+            color:                                      $seakatextcolor
+        .progress-value 
+            animation:                                  load4 12s normal forwards
+            border-radius:                              100px
+            background:                                 $seakatextcolor
+            height:                                     3px
+            width:                                      0
+        .project-container2 a:hover 
+                cursor:                                 url('/uploads/cursor-3.png'), default
+        @keyframes load4
+            0%
+                width:                                  0
+            100%
+                width:                                  100%
+
+        
+                    
+.project-container-inner
+    position:                                           relative
+.project-container-h1
+    font-size:                                          50px
+    -webkit-text-stroke-width:                          1.5px
+    padding:                                            1rem
+    @media #{ $slargeup }
+        position: relative
+        left: -170px
+        font-size:                                      64px
+
+.project-container1
+    margin:                                             0 1.5rem  
+    position:                                           relative
+    @media #{ $smediumup }
+        width:                                          489px
+        height:                                         573px
+
+.project-container-h2
+    position:                                           absolute
+    left:                                               -12%
+    top:                                                4%
+
+.project-container2
+    padding-top:                                        1rem
+    
+
+.project-container-img
+    position:                                           absolute
+    top:                                                50%
+    left:                                               50%
+    transform:                                          translate(-50%, -50%)
+    margin-top:                                         1.5rem
+
+.project-container-p
+    font-size:                                          $picofont
+    font-family:                                        obviously
+    margin-bottom:                                      0
+    transform:                                          rotate(270deg)
+    position:                                           absolute
+    bottom:                                             11%
+    left:                                               -15%
+    @media #{ $smediumup }
+        left:                                           -7%
+    &:before
+        height:                                         1.5px
+        width:                                          100%
+        content:                                        ''
+        display:                                        inline-block
+        position:                                       relative
+        vertical-align:                                 middle
+        right:                                          0.7em
+        margin-left:                                    -100%
+        
+        
+        
+.livesite-container
+    width:                                              100px
+    height:                                             100px
+    display:                                            flex
+    justify-content:                                    center
+    align-items:                                        center
+    border-radius:                                      50%
+    position:                                           relative
+    transform:                                          translate(180px, -60px)
+    top:                                                -10%
+    @media #{ $smediumup }
+        transform:                                      translate(453px, -80px) 
+    @media #{ $slargeup }
+        transform:                                      translate(550px, -100px)   
+    a 
+        color:                                          $white
+        font-size:                                      $picofont
+        font-family:                                    avenir
+
+
+.project-flex
+    @media #{ $slargeup }
+        display:                                        flex
+        justify-content:                                space-between
+        align-items:                                    center
+
+.progress-container
+    position:                                           absolute
+    right:                                              -50% 
+    @media #{ $mlaptop }
+        right:                                          -70%
+    @media #{ $laptop }
+        right:                                          -90%
+    @media #{ $laptopup }
+        right:                                          -100%
+
+.progress
+    border-radius:                                      100px
+    width:                                              150px
+    height:                                             3px
+    transform:                                          rotate(90deg)
+.progress-span
+    font-family:                                        obviously
+    font-weight:                                        400
+    line-height:                                        160%
+    font-size:                                          18px
+    position:                                           relative
+
+.progress-span1 
+    top:                                                -75px
+    right:                                              -64px
+
+.progress-span2
+    right:                                              -63px
+    top:                                                73px
+
+
+
+
+

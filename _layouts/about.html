@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+    {%- include shell/head.html -%}
+    <body class="is-{{ class }} {{ moreClass }}">
+        <a class="sr" href="#main">Skip to content</a>
+        <h1 class="sr">{{ site.title }}</h1>
+        <main class="about-container" id="">
+            <div class="image-bg">
+                <nav role="navigation" class="about-nav-container">
+                    <div id="aboutMenuToggle">
+                        <input id="closeIcon" type="checkbox">
+                        <p class="mb-0 about-menu-p">Menu</p>
+                        <span></span>
+                        <span></span>
+                    
+                        <ul class="none" id="aboutMenu">
+                            <li><a href="/">Home</a></li>
+                            <li><a href="/about" target="_blank">About</a></li>
+                            <li><a href="/#contacts">Contact</a></li>
+                            <li><a href="/#projects">Projects</a></li>
+                        </ul>
+                    </div>
+                </nav>
+                <section class="about-container1">
+                    <div class="show-slargeup">
+                        <img class="about-img" src="/uploads/chief.png" alt="Chidinma portrait">
+                    </div>
+                    <div class="about-text">
+                        <div class="about-h1-container" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 200; scroll: true; repeat: true">
+                            <h1 class="about-h1 about-h1-1">
+                                Hello! I'm Chidinma, but you can call me Chidsss.
+                            </h1>
+                        </div>
+                        <p class="about-text-p" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 400; scroll: true; repeat: true">
+                            Lovely to meet you. Intros are a bit weird but -
+                        </p>
+                        <p class="about-text-p" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 600; scroll: true; repeat: true">
+                            I'm Chidinma. I'm chronically online and I design experiences and interfaces for the internet.
+                        </p>
+                        <p class="about-text-p" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 800; scroll: true; repeat: true">
+                            I'm Nigerian but Berlin is my home for now. A typical work day for me includes drinking water, hitting the gym and creating intuitive product experiences that provide value to stakeholders and while prioritising users needs. The latter part I achieve by leveraging research, data, and knowledge from cross-functional teams.
+                        </p>
+                        <p class="about-text-p" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 1000; scroll: true; repeat: true">
+                            I've done this for the past 6 years within large organisations, lean startup teams, solo and as a freelancer.
+                        </p>
+                        
+                        <div class="about-qa" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 1200; scroll: true; repeat: true">
+                            <h3 class="about-question">Where do you see yourself in 3 years?</h3>
+                            <p class="about-text-p">
+                                It's hard to tell. Covid thought us life is unexpected. But if you're a genie, I hope to be in the balance between an IC and a manager in a design team that operates at a high level of craft and detail while keeping the user and business needs in mind and helping my team grow.
+                            </p>
+                        </div>
+                        
+                        <div class="about-qa" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 1400; scroll: true; repeat: true">
+                            <h3 class="about-question">How did you get into design?</h3>
+                            <p class="about-text-p">
+                                The summary is that I wanted to develop anti-virus software because my dad's laptop was affected by a virus. I studied Computer science in hopes that it'll help me achieve that. It didn't. After school, I got into a web design internship because I took a liking to beautiful websites and my then tutor introduced me to Figma.
+                            </p>
+                        </div>
+                        
+                        <div class="about-personal" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 1600; scroll: true; repeat: true">
+                            <h2 class="about-h2">Traveller. Chef. Writer.</h2>
+                            <p class="about-text-p">
+                                When on a break from my screen, I'm in my fuzzy chair reading a book so good it takes over my personality or replicating a recipe I saved on Instagram or preparing for a trip, coming back from a trip or planning a trip.
+                            </p>
+                            <p class="about-text-p">
+                                Documentation and language are very important to me so I write a light-hearted newsletter about my life experiences.
+                            </p>
+                            <p class="about-text-p">
+                                Occasionally, I write about my design learnings and experiment on Medium.
+                            </p>
+                        </div>
+                        
+                        <ul class="none about-ul" >
+                            <li class="about-li" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 1800; scroll: true; repeat: true">
+                                <a class="about-a" href="https://open.spotify.com/user/chidinma" target="_blank" rel="noopener noreferrer">
+                                    Spotify
+                                </a>
+                            </li>
+                            <li class="about-li" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 2000; scroll: true; repeat: true">
+                                <a class="about-a" href="https://www.linkedin.com/in/chidinma-nwogbo/" target="_blank" rel="noopener noreferrer">
+                                    LinkedIn
+                                </a>
+                            </li>
+                            <li class="about-li" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 2200; scroll: true; repeat: true">
+                                <a class="about-a" href="mailto:chinwogbo@gmail.com" target="_blank" rel="noopener noreferrer">
+                                    Email
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+            
+            <script>
+                var menu = document.getElementById('aboutMenu');
+                var closeIcon = document.getElementById("closeIcon");
+
+                menu.addEventListener('click', handleMenuClick);
+
+                function handleMenuClick(event) {
+                    if (event.target instanceof HTMLAnchorElement) {
+                        closeIcon.checked = false;    
+                    }
+                }
+            </script>
+            {%- include shell/foot.html -%}
+        </main>
+    </body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+    {%- include shell/head.html -%}
+    <body class="is-{{ class }} {{ moreClass }}">
+        <a class="sr" href="#main">Skip to content</a>
+        <h1 class="sr">{{ site.title }}</h1>
+        <main class="project-container" id="">
+            <div class="image-bg">
+                <nav role="navigation" class="project-nav-container">
+                    <div id="projectMenuToggle">
+                        <input id="closeIcon" type="checkbox">
+                        <p class="mb-0 project-menu-p">Menu</p>
+                        <span></span>
+                        <span></span>
+                    
+                        <ul class="none" id="projectMenu">
+                            <li><a href="/">Home</a></li>
+                            <li><a href="/about" target="_blank">About</a></li>
+                            <li><a href="/#contacts">Contact</a></li>
+                            <li><a href="/#projects">Projects</a></li>
+                        </ul>
+                    </div>
+                </nav>
+                <section class="project-container1">
+                    <div class="project-content">
+                        <div class="project-header" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 200; scroll: true; repeat: true">
+                            <h1 class="project-title">Paystack Terminal</h1>
+                            <p class="project-subtitle">Senior Product Designer • Fintech • 2024</p>
+                        </div>
+                        
+                        <div class="project-overview" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 400; scroll: true; repeat: true">
+                            <h2>Overview</h2>
+                            <p>I led the end-end design of Paystack's Terminal, taking it from 0->1, from research to implementation. Paystack Terminal is now live and adopted by 200+ businesses and has become a chargeable tool within Paystack's suite of products.</p>
+                        </div>
+
+                        <div class="project-problem" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 600; scroll: true; repeat: true">
+                            <h2>Problem</h2>
+                            <p>Businesses have navigated through fragmented payment ecosystems, managing separate channels for cash transactions, point-of-sale (POS) systems, and online payments. This fragmentation not only complicates financial processes for businesses but also hampers reconciliation and transparency.</p>
+                        </div>
+
+                        <div class="project-solution" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 800; scroll: true; repeat: true">
+                            <h2>Solution</h2>
+                            <p>The beta release of Paystack Terminal was initially launched to a select group of merchants before being rolled out more widely. As Paystack's first tool of its kind, it involved a request form for merchants to get access to this Terminal and a backend in the internal tool to ensure fulfilment.</p>
+                        </div>
+
+                        <div class="project-results" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 1000; scroll: true; repeat: true">
+                            <h2>Results</h2>
+                            <ul>
+                                <li>1.6+ billion in Transactions</li>
+                                <li>240+ merchants</li>
+                                <li>90% success rate</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-cta" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 1200; scroll: true; repeat: true">
+                            <a href="https://chidinma.framer.website/paystack-terminal" target="_blank" class="project-link">
+                                View Full Case Study
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            
+            <script>
+                var menu = document.getElementById('projectMenu');
+                var closeIcon = document.getElementById("closeIcon");
+
+                menu.addEventListener('click', handleMenuClick);
+
+                function handleMenuClick(event) {
+                    if (event.target instanceof HTMLAnchorElement) {
+                        closeIcon.checked = false;    
+                    }
+                }
+            </script>
+            {%- include shell/foot.html -%}
+        </main>
+    </body>
+</html> 

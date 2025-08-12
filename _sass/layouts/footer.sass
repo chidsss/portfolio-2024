@@ -1,0 +1,83 @@
+// 
+        // footer
+.footer-container
+        background-color:                       $primarycolor
+        padding:                                3rem 1rem
+        position:                               relative
+        @media #{ $slargeup }
+                padding:                        6rem 1rem
+                height:                         100vh
+                width:                          40vw
+        @media #{ $mlaptop }
+                padding:                        6rem 2rem
+
+.footer-container1
+        margin:                                 0 auto
+        max-width:                              600px
+
+.footer-container2
+        padding-bottom:                         2.5rem
+        
+.footer-back-to-top
+        color:                                  $white
+        font-family:                            obviously
+        font-weight:                            500
+        font-style:                             normal
+        font-size:                              15px
+        &:hover, &:active
+                color:                  $white
+        svg
+                transform:                      rotate(90deg)
+                height:                         16px
+                @media #{ $slargeup }
+                        height:                 18px
+                        transform:              rotate(0)
+                        
+
+                
+
+.footer-p
+        font-family:                            'obviously'
+        font-size:                              $smallfont
+        font-style:                             normal
+        color:                                  $white
+        font-weight:                            600
+        max-width:                              450px
+        padding:                                1rem 0
+        line-height:                            34.92px
+
+       
+
+.footer-ul
+        display:                                flex
+        justify-content:                        space-between
+        max-width:                              300px
+        margin-bottom:                          4rem
+
+.footer-li
+        &::before
+                content:                        '-'
+                color:                          $white
+                width:                          17px
+                height:                         3px
+                
+
+.footer-a
+        font-family:                            obviously
+        font-weight:                            600
+        font-style:                             normal
+        color:                                  $white
+        &:active, &:focus , &:hover
+                color:                          $white
+        
+        
+
+
+.footer-recognition  
+        position: absolute
+        bottom: 0             
+        color:                                  $white
+        font-family:                            obviously
+        font-weight:                            500
+        font-style:                             normal
+        font-size:                              13px

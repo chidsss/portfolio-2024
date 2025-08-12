@@ -1,0 +1,54 @@
+# Site info
+title: 'Chidinma Nwogbo - Product Designer'
+description: 'Product Designer based in Berlin, creating intuitive experiences for the internet'
+url: ''
+site_manager: 'Moyinoluwa Ariyo'
+
+
+
+# Build settings
+markdown: kramdown
+kramdown:
+  entity_output: as_char
+
+
+# Handling Reading
+charset: "utf-8"
+
+
+# Collections
+collections:
+  uploads:
+    title:  Uploads (Media & Files)
+    output: true
+  projects:
+    output: true
+
+# Defaults
+defaults:
+  - scope:
+      type: projects
+    values:
+      permalink: '/:title/'
+      author: Moyin
+
+# Extraneous folders to include
+include: 
+  - _pages
+  
+
+# Handling Sass
+sass:
+  sass_dir: _sass
+  style: compressed
+
+  
+# Files to exclude on build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - ".gitignore"

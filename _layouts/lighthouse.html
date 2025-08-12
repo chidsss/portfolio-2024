@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+    {%- include shell/head.html -%}
+    <body class="is-{{ class }} {{ moreClass }}">
+        <a class="sr" href="#main">Skip to content</a>
+        <h1 class="sr">{{ site.title }}</h1>
+        <main class="" id="">
+            <nav role="navigation" class="nav-container-single-lighthouse">
+                <div id="menuToggle-single-lighthouse">
+                    <input id="closeIcon" type="checkbox">
+                    <p class="mb-0">Menu</p>
+                    <span></span>
+                    <span></span>
+                
+                    <ul class="none" id="menu-single-lighthouse">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/#contacts">Contact</a></li>
+                        <li><a href="/#projects">Projects</a></li>
+                    </ul>
+                </div>
+            </nav>    
+            <section class="">
+                <div class="mobile-web" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 200; scroll: true; repeat: true">
+                    <span class="">
+                        <a href="/">
+                            {%- include icons.html icon= 'circle-back-arrow' -%}
+                        </a>
+                    </span>
+                    <p class="mb-0 mobile-web-p">
+                        MOBILE & WEB
+                    </p>
+                </div>
+                <div class="about-lighthouse-container">
+                    <div class="about-lighthouse lighthouse-text-center">
+                        <h1 uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 300; scroll: true; repeat: true">
+                            Lighthouse
+                        </h1>
+                        <p uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 400; scroll: true; repeat: true">
+                            Lighthouse is an audio streaming platform that gives you access to sermons and messages preached from various preachers. It categories messages according to moods and topics for listeners. Listeners are able to select their favorite preachers, subscribe, create playlists and generally control their experience.
+                        </p>
+                        <ul class="none about-lighthouse-ul">
+                            <li uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 500; scroll: true; repeat: true">
+                                <a href="">View in App Store</a>
+                            </li>
+                            <li uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 600; scroll: true; repeat: true">
+                                <a href="">View in Play Store</a>
+                            </li>
+                            <li uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 700; scroll: true; repeat: true">
+                                <a href="https://lighthouse-7d374.web.app/">View Live Site</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="about-lighthouse-image-container">
+                        <img src="/uploads/lighthouse-first.png" alt="A view of lighthouse on mobile" uk-scrollspy="cls: uk-animation-slide-right-medium; delay: 200; scroll: true; repeat: true">
+                    </div> 
+                </div>
+            </section>
+            <section class="lighthouse-workflow-container">
+                <div class="lighthouse-text-center p-1">
+                    <h1 class="lighthouse-h1" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 200; scroll: true; repeat: true">
+                        i. My Role
+                    </h1>
+                    <p class="lighthouse-p" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 300; scroll: true; repeat: true">
+                        As an Independent designer, I was responsible for the interface and experience of the apps, from user flows, sketching ideas, creating mid- fidelity and high fidelity mockups for the mobile app for listeners, web app for creators and the website.
+                    </p>
+                    <p class="lighthouse-p" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 400; scroll: true; repeat: true">
+                        The brand and creative team also refreshed Koya’s brand identity. A new colour palette, a new typeface (Gordita) and tons of other updates. Feedback received + new brand made sense for us to reimagine and improve the app experience.
+                    </p>
+                </div>
+                <div class="lighthouse-text-center p-1">
+                    <h1 class="lighthouse-h1" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 500; scroll: true; repeat: true">
+                        ii. Challenge
+                    </h1>
+                    <p class="lighthouse-p" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 600; scroll: true; repeat: true">
+                        Currently, messages by preachers can be found on popular podcast app like Spotify or Apple podcast. Most messages however, are on YouTube or recorded in CDs and sold in church premises.
+                    </p>
+                    <p class="lighthouse-p" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 700; scroll: true; repeat: true">
+                        The challenge with this is that these messages do not exist under one umbrella so finding them can be difficult. CDs can be lost which will mean that message is lost. Lack of a house containing them all makes it difficult for user to find messages that address specific life issues they are going through or answers to questions they seek.
+                    </p>
+                </div>
+                <div class="lighthouse-workflow-container1">
+                    <div class="lighthouse-text-center">
+                        <h1 class="lighthouse-h1" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 200; scroll: true; repeat: true">
+                            iii. User flows 
+                        </h1>
+                        <p class="lighthouse-p" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 300; scroll: true; repeat: true">
+                            Working closely with the client, I created user flows to enable us focus on what the user needs to get done and how to deliver that in the most effective manner possible. 
+                        </p>
+                    </div>
+                    <div class="user-research-container">
+                        <img src="/uploads/lighthouse-userflows.png" alt="User research images" uk-scrollspy="cls: uk-animation-slide-right-medium; delay: 200; scroll: true; repeat: true">
+                    </div>
+                    <p class="lighthouse-p tx-c picotext" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 300; scroll: true; repeat: true">User flows</p>
+                </div>
+                <div class="lighthouse-workflow-container4">
+                    <div class="lighthouse-text-center p-1">
+                        <h1 class="lighthouse-h1" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 200; scroll: true; repeat: true">
+                            iv. Implementation 
+                        </h1>
+                        <p class="lighthouse-p" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 300; scroll: true; repeat: true">
+                            I sketched countless ideas and brainstormed various possibilities with the client and created low-fidelity wireframes and prototypes to test. The outcome was four distinct views: Lights, explore (discovery), Search and Collection (favorites and alerts management).
+                        </p>
+                    </div>
+                    <div>
+                        <div>
+                            <div uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 200; scroll: true; repeat: true">
+                                <img src="/uploads/lighthouse-wireframes.webp" alt="A picture of the mobile wireframes">
+                            </div>
+                            <div class="d-flx j-c-ce">
+                                <button class="lighthouse-btn">
+                                    View Wireframes in High Res (PDF)
+                                </button>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="/uploads/lighthouse-component.png" alt="components used in lighthouse">
+                        </div>       
+                        <div class="lighthouse-workflow-container1">
+                            <p class="lighthouse-text-center lighthouse-workflow-title" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 200; scroll: true; repeat: true">
+                                Lights
+                            </p>
+                            <div class="lighthouse-mockup-container">    
+                                <div class="lighthouse-mockup-container2">
+                                    <img src="/uploads/lights-1.png" alt="First mobile view" uk-scrollspy="cls: uk-animation-slide-right-medium; delay: 200; scroll: true; repeat: true">
+                                    <img src="/uploads/lights-2.png" alt="Second mobile view" uk-scrollspy="cls: uk-animation-slide-right-medium; delay: 200; scroll: true; repeat: true">
+                                    <img src="/uploads/lights-3.png" alt="Third mobile view" uk-scrollspy="cls: uk-animation-slide-right-medium; delay: 200; scroll: true; repeat: true">
+                                </div>                       
+                            </div>
+                            <p class="lighthouse-p lighthouse-mockup-text lighthouse-text-center" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 300; scroll: true; repeat: true">
+                                As a user the primary thing you are coming to achieve using this app is to listen to a message. You can either listen to messages you normally listen to, messages from your favorites, messages based on your mood or recommended messages.
+                            </p>
+                        </div>
+                        <div class="lighthouse-workflow-container2">
+                            <p class="lighthouse-text-center lighthouse-workflow-title" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 200; scroll: true; repeat: true">
+                                Explore, Collection & Search
+                            </p>
+                            <div class="lighthouse-xtra-views">
+                                <div uk-scrollspy="cls: uk-animation-slide-right-medium; delay: 200; scroll: true; repeat: true">
+                                    <div class="lighthouse-xtra-img-container">
+                                        <img src="/uploads/explore-lighthouse.png" alt="Explore image">
+                                    </div>
+                                    <p class="lighthouse-p tx-c picotext">
+                                        Explore View
+                                    </p>
+                                </div>
+                                <div uk-scrollspy="cls: uk-animation-slide-right-medium; delay: 200; scroll: true; repeat: true">
+                                    <div class="lighthouse-xtra-img-container">
+                                        <img src="/uploads/collection-lighthouse.png" alt="Collection image">
+                                    </div>
+                                    <p class="lighthouse-p tx-c picotext">
+                                        Collection View
+                                    </p>
+                                </div>
+                                <div uk-scrollspy="cls: uk-animation-slide-right-medium; delay: 200; scroll: true; repeat: true">
+                                    <div class="lighthouse-xtra-img-container">
+                                        <img src="/uploads/search-lighthouse.png" alt="Search lighthouse image">
+                                    </div>
+                                    <p class="lighthouse-p tx-c picotext">
+                                        Search View
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div>
+                                <div class="lighthouse-text-center p-1">
+                                    <h2 class="lighthouse-h2" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 200; scroll: true; repeat: true">
+                                        The Preachers experience
+                                    </h2>
+                                    <p class="lighthouse-p" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 300; scroll: true; repeat: true">
+                                        Preachers need an easy to use interface to peform necessary tasks. They need upload message for their listeners. Also, view analytics to show how many listeners and subscribers and finally see a catalogue of messages.
+                                    </p>
+                                </div>
+                                <ul class="none lighthouse-ul lighthouse-text-center">
+                                    <li class="lighthoue-slide-li" onclick="currentSlide(1)">
+                                        {%- include icons.html icon= 'upload-square' -%}
+                                    </li>
+                                    <li class="lighthoue-slide-li" onclick="currentSlide(2)">
+                                        {%- include icons.html icon= 'graph-stats-square' -%}
+                                    </li>
+                                    <li class="lighthoue-slide-li" onclick="currentSlide(3)">
+                                        {%- include icons.html icon= 'playlist-square' -%}
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lighthouse-workflow-container1">
+                                <div class="lighthouse-slideshow-single" uk-scrollspy="cls: uk-animation-slide-right-medium; delay: 200; scroll: true; repeat: true">
+                                    <img src="/uploads/Uploads.png" alt="Image of uploads">
+                                </div>
+                                <div class="lighthouse-slideshow-single" uk-scrollspy="cls: uk-animation-slide-right-medium; scroll: true; repeat: true">
+                                    <img src="/uploads/lighthouse-library.png" alt="Image of lighthouse library">
+                                </div>
+                                <div class="lighthouse-slideshow-single" uk-scrollspy="cls: uk-animation-slide-right-medium; scroll: true; repeat: true">
+                                    <img src="/uploads/lighthouse-analytics.png" alt="Image of lighthouse analytics">
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="lighthouse-text-center p-1">
+                    <h1 class="lighthouse-h1" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 200; scroll: true; repeat: true">
+                        v. Conclusion  
+                    </h1>
+                    <p class="lighthouse-p mt-1" uk-scrollspy="cls: uk-animation-slide-bottom-medium; delay: 300; scroll: true; repeat: true">
+                        The app is currently in beta testing and will launch in the coming weeks.
+                    </p>
+                </div>
+            </section>
+            <footer class="lighthouse-footer">
+                <p class="mb-0 lighthouse-footer-container">
+                    <a href="/npower" class="single-footer-a">
+                        <span class="mr-h">
+                            {%- include icons.html icon= 'back-arrow' -%}
+                        </span>
+                        Previous Project
+                    </a>
+                </p>
+            </footer>
+        </main>
+        <script>
+            let slideIndex = 1;
+            showSlides(slideIndex);
+
+
+            //Thumbnail text controls
+            function currentSlide(n) {
+                showSlides(slideIndex = n);
+            }
+
+            function showSlides(n) {
+            let i;
+            let slides = document.getElementsByClassName("lighthouse-slideshow-single");
+            var textList = document.getElementsByClassName("lighthoue-slide-li");
+
+            if (n > slides.length) {slideIndex = 1}
+            if (n < 1) {slideIndex = slides.length}
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            for (i = 0; i < textList.length; i++) {
+                textList[i].className = textList[i].className.replace(" active", "");
+            }
+
+
+            slides[slideIndex-1].style.display = "block";
+            textList[slideIndex-1].className += " active";
+            }
+        </script>
+        {%- include shell/foot.html -%}
+    </body>
+</html>
